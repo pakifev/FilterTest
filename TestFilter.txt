@@ -1,0 +1,16 @@
+[Adblock Plus 2.0]
+! Homepage: https://github.com/pakifev/FilterTest/new/main
+! Title: YousList
+! Version: 1.0.0
+
+! General element hiding rules
+##amp-ad
+##amp-embed.ad_cnt
+##amp-sticky-ad
+##div#adbay_adExpandDiv
+##div#adbay_adExpandIframe
+##div#adya_area
+##div#livereAd
+##div#livere_ad
+##div#mobitree
+##div#mobitreeP
